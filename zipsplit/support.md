@@ -19,8 +19,9 @@ Put all chunks (`Pack.zip.001`, `Pack.zip.002`, …) in one folder. On Mac or Li
 or The Unarchiver (Mac); they find the other chunks themselves.
 
 **Which format should I pick?**
-ZIP opens everywhere. TAR.GZ and TAR.XZ are common on Linux and compress more but need a tool on
-Windows. 7Z compresses best and is the only format with a password.
+ZIP is fastest and opens on any device. TAR.GZ is much like ZIP and is common on Mac and Linux.
+TAR.XZ is the smallest for documents, but the slowest. 7Z is the only one with a password, and
+it's slower.
 
 **Why is 7Z or TAR.XZ slow on videos?**
 They compress everything, including video that is already compressed. ZIP stores photos, videos
@@ -32,15 +33,15 @@ about a third. Check your provider's limit.
 
 **Does compression continue if I leave the app?**
 Yes. iOS shows a Live Activity with progress and a Cancel button. A very long job can still be
-stopped by iOS if the device is low on power or memory; start it again with Compress Again.
+stopped by iOS if the device is low on power or memory; start it again with Compress again.
 
 **Can I use it from Shortcuts or Siri?**
 Yes: the "Compress Files" action takes files and returns the archive chunks. Siri phrases:
 "Compress with Zip & Split", "Zip with Zip & Split", "Split for email with Zip & Split".
 
 **Do you see my files?**
-No. Zip & Split doesn't send your files or data anywhere. Its only network use is Apple's StoreKit,
-for purchases and restores. See the [privacy policy](/zipsplit/privacy/).
+No. Your files never leave your device unless you share them. Zip & Split contacts only Apple, for
+the price and purchase of Zip & Split Pro. See the [privacy policy](/zipsplit/privacy/).
 
 **The 7Z password is lost.**
 It isn't stored anywhere, so we can't recover it.
@@ -58,8 +59,9 @@ chunks per archive.
 чи The Unarchiver (Mac): вони самі знайдуть решту.
 
 **Який формат обрати?**
-ZIP відкривається всюди. TAR.GZ і TAR.XZ поширені в Linux, стискають сильніше, але у Windows
-потрібен інструмент. 7Z стискає найкраще і лише він підтримує пароль.
+ZIP найшвидший і відкривається на будь-якому пристрої. TAR.GZ схожий на ZIP і поширений на Mac
+та в Linux. TAR.XZ дає найменший архів для документів, але він найповільніший. 7Z — єдиний із
+паролем, і він повільніший.
 
 **Чому 7Z або TAR.XZ повільні на відео?**
 Вони стискають усе, навіть уже стиснене відео. ZIP зберігає фото, відео й аудіо як є, тому
@@ -78,8 +80,8 @@ ZIP відкривається всюди. TAR.GZ і TAR.XZ поширені в 
 Zip & Split», «Zip with Zip & Split», «Split for email with Zip & Split».
 
 **Ви бачите мої файли?**
-Ні. Zip & Split нікуди не надсилає ваші файли чи дані. Мережу він використовує лише для Apple
-StoreKit: для покупок і їх відновлення. Див. [політику конфіденційності](/zipsplit/privacy/).
+Ні. Ваші файли не залишають пристрій, доки ви самі ними не поділитеся. Zip & Split звертається
+лише до Apple: по ціну Zip & Split Pro і для покупки. Див. [політику конфіденційності](/zipsplit/privacy/).
 
 **Я забув пароль до 7Z.**
 Його ніде не збережено, тож відновити ми не можемо.

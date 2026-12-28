@@ -5,7 +5,7 @@ permalink: /zipsplit/privacy/
 
 # Zip & Split: Privacy Policy
 
-_Last updated: 13 November 2026_
+_Last updated: 28 December 2026_
 
 ## English
 
@@ -13,9 +13,12 @@ Zip & Split doesn't collect, store on a server, share or sell any personal data.
 
 - **No accounts, no analytics, no ads, no tracking.** Zip & Split has no sign-in and contains no
   analytics, advertising or tracking code.
-- **No network.** Zip & Split doesn't send your files or data anywhere. Its only network use is
-  Apple's StoreKit, for purchases and restores. Your photos, videos and files are copied into the
-  app's private storage on your device, compressed there, and stay there.
+- **What goes online.** Your photos, videos and files are copied into the app's private storage
+  on your device, compressed there, and stay there: they never leave your device unless you
+  share them. The app contacts only Apple, for the price and purchase of Zip & Split Pro.
+- **Free packs.** To count your 3 free packs, the app keeps a list of random pack IDs in your
+  iCloud Keychain. It holds no file names or contents. Apple may sync it between your own
+  devices, and it stays there if you delete the app. We can't see it.
 - **You decide what leaves the device.** A file leaves only when you share, send or drag an
   archive or its chunks somewhere yourself (for example into Mail). That sharing is handled by the
   app you choose, under its own policy.
@@ -39,9 +42,14 @@ Zip & Split не збирає, не зберігає на сервері, не �
 
 - **Без облікових записів, аналітики, реклами й відстеження.** У Zip & Split немає входу, а в коді
   немає аналітики, реклами чи відстеження.
-- **Без мережі.** Zip & Split нікуди не надсилає ваші файли чи дані. Мережу він використовує лише
-  для Apple StoreKit: для покупок і їх відновлення. Ваші фото, відео та файли копіюються
-  в закрите сховище застосунку на вашому пристрої, там стискаються й там залишаються.
+- **Що виходить у мережу.** Ваші фото, відео та файли копіюються в закрите сховище застосунку
+  на вашому пристрої, там стискаються й там залишаються: вони не залишають пристрій, доки ви
+  самі ними не поділитеся. Застосунок звертається лише до Apple: по ціну Zip & Split Pro і для
+  покупки.
+- **Безкоштовні паки.** Щоб рахувати 3 безкоштовні паки, застосунок зберігає у вашій В'язці
+  iCloud список випадкових ідентифікаторів паків. У ньому немає ні назв, ні вмісту файлів. Apple
+  може синхронізувати його між вашими пристроями, і він залишається, якщо видалити застосунок. Ми
+  його не бачимо.
 - **Ви самі вирішуєте, що залишає пристрій.** Файл залишає пристрій, лише коли ви самі ділитеся,
   надсилаєте чи перетягуєте архів або його частини (наприклад, у Пошту). Це робить застосунок, який
   ви обрали, за власною політикою.
